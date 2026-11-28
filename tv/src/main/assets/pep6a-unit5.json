@@ -1,0 +1,155 @@
+{
+  "id": "pep6a-unit5",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": 5,
+  "unitTitle": "Exploring space",
+  "origin": "续看票自编太空观察与航天日常练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-u5-01",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "辨认观测记录中的天体",
+      "prompt": "夜空笔记写着：“I can see the Moon above the trees.” 小作者看见了什么？",
+      "options": [
+        "the Moon",
+        "the Sun",
+        "Mars"
+      ],
+      "answer": 0,
+      "hint": "找 can see 后面的名词。",
+      "explanation": "the Moon 指月球。above the trees 描述它在观察者视野中的位置。"
+    },
+    {
+      "id": "pep6a-u5-02",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "理解太空职业词汇",
+      "prompt": "“My aunt works on a space station. She is an astronaut.” Which word names her job?",
+      "options": [
+        "station",
+        "astronaut",
+        "space"
+      ],
+      "answer": 1,
+      "hint": "哪一个词指人，而另两个词指地方或空间？",
+      "explanation": "astronaut 指航天员。space station 指空间站。"
+    },
+    {
+      "id": "pep6a-u5-03",
+      "subject": "英语",
+      "level": "简单",
+      "type": "判断",
+      "skill": "理解观察地点",
+      "prompt": "日志里写着：“I saw the stars from our garden.” 观察者当时在花园里。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "from 后面的地点表示从哪里观察。",
+      "explanation": "from our garden 说明观察者是在自家花园里看星星。"
+    },
+    {
+      "id": "pep6a-u5-04",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "读懂问句中的数量线索",
+      "prompt": "观测员回答：“Two. I saw Mars and Venus.” 她最可能在回答哪个问题？",
+      "options": [
+        "When did you see the planets?",
+        "Where did you see the planets?",
+        "How many planets did you see?"
+      ],
+      "answer": 2,
+      "hint": "看回答的第一个词，再看它后面列了几项。",
+      "explanation": "Two 给出数量，后面列出了火星和金星，所以问句应以 How many 开头。"
+    },
+    {
+      "id": "pep6a-u5-05",
+      "subject": "英语",
+      "level": "中等",
+      "type": "判断",
+      "skill": "阅读航天员作息",
+      "prompt": "“At nine, Lin checks the plants on the space station. At ten, she calls home.” Lin 九点给家里打电话。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "把两个时间分别与其后的动作配对。",
+      "explanation": "九点她检查植物；十点她才给家里打电话。"
+    },
+    {
+      "id": "pep6a-u5-06",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "根据展签理解太阳与行星",
+      "prompt": "展签写道：“The Sun makes its own light. Planets reflect sunlight.” 依据展签，哪句正确？",
+      "options": [
+        "Planets shine by reflecting sunlight.",
+        "Planets make all their own sunlight.",
+        "The Sun gets its light from planets."
+      ],
+      "answer": 0,
+      "hint": "reflect 表示反射。想想光从哪里来，又到了哪里。",
+      "explanation": "展签说明行星反射太阳光，因此可见；太阳自身发光。"
+    },
+    {
+      "id": "pep6a-u5-07",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "比较两份天空观测记录",
+      "prompt": "Ava: “On Monday, clouds hid the Moon. On Tuesday, I saw it clearly.” Which note matches Ava’s report?",
+      "options": [
+        "Ava saw the Moon on Monday only.",
+        "Ava saw the Moon clearly on Tuesday.",
+        "The Moon was gone on Monday."
+      ],
+      "answer": 1,
+      "hint": "云挡住视线和天体消失，意思一样吗？",
+      "explanation": "周一云遮住了月球，周二 Ava 看清了月球。周一看不清并不表示月球消失了。"
+    },
+    {
+      "id": "pep6a-u5-08",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "从上下文判断代词指向",
+      "prompt": "“A robot on Mars found a dark rock. It took a photo of the rock and sent the photo to Earth.” What took the photo?",
+      "options": [
+        "Earth",
+        "The rock",
+        "The robot"
+      ],
+      "answer": 2,
+      "hint": "先找第一句里能执行拍照任务的对象。",
+      "explanation": "承接第一句的动作主语，It 指机器人。岩石是它拍摄的对象。"
+    },
+    {
+      "id": "pep6a-u5-09",
+      "subject": "英语",
+      "level": "较难",
+      "type": "判断",
+      "skill": "区别计划与实际观测",
+      "prompt": "“We planned to look at Mars, but clouds covered the sky. We looked at a map of Mars instead.” 这次活动中，同学们通过看地图了解了火星。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "留意 planned to 和 instead 前后，分别写了什么。",
+      "explanation": "原计划观测火星被云层打断，学生改为看火星地图，所以判断成立。"
+    }
+  ]
+}

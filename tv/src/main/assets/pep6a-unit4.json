@@ -1,0 +1,155 @@
+{
+  "id": "pep6a-unit4",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": 4,
+  "unitTitle": "Managing money well",
+  "origin": "续看票自编购物与零用钱计划情境练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-u4-01",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "询问单件商品的价格",
+      "prompt": "想知道柜台上这顶帽子的价格，你会问哪一句？",
+      "options": [
+        "How many hats are there?",
+        "What colour is this hat?",
+        "How much is this hat?"
+      ],
+      "answer": 2,
+      "hint": "价格的回答通常是一个金额。",
+      "explanation": "How much is this hat? 表示“这顶帽子多少钱？”"
+    },
+    {
+      "id": "pep6a-u4-02",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "理解存钱目的",
+      "prompt": "“I save five yuan each week for a football.” 这笔钱准备做什么？",
+      "options": [
+        "Buy a football.",
+        "Sell a football.",
+        "Play football every day."
+      ],
+      "answer": 0,
+      "hint": "想想 save money for 后面跟着什么。",
+      "explanation": "save ... for a football 指为了买足球而存钱。"
+    },
+    {
+      "id": "pep6a-u4-03",
+      "subject": "英语",
+      "level": "简单",
+      "type": "判断",
+      "skill": "判断免费活动的含义",
+      "prompt": "票面写着：“Entry is free for children today.” 今天小朋友可以免费入场。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "留意 free 用在票面上是什么意思。",
+      "explanation": "这里 free 表示免费，今天儿童入场无需付费。"
+    },
+    {
+      "id": "pep6a-u4-04",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "区分需要和想要的物品",
+      "prompt": "Nina 说：“My only pen is broken. I’d also like a toy fox.” 她明天上课要写字，先买什么最符合这个需要？",
+      "options": [
+        "A toy fox.",
+        "A new pen.",
+        "A toy box."
+      ],
+      "answer": 1,
+      "hint": "先找出她已有的物品出了什么问题。",
+      "explanation": "她唯一的笔坏了，上课写字需要一支新笔；玩具是她想要的东西。"
+    },
+    {
+      "id": "pep6a-u4-05",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "辨认付款与找零",
+      "prompt": "“Here is ten yuan. The card costs six yuan.” 店员应怎样说？",
+      "options": [
+        "Your change is six yuan.",
+        "Your change is ten yuan.",
+        "Your change is four yuan."
+      ],
+      "answer": 2,
+      "hint": "找零是顾客付的钱减去价格。",
+      "explanation": "收到 10 元，卡片售价 6 元，要找零 4 元。"
+    },
+    {
+      "id": "pep6a-u4-06",
+      "subject": "英语",
+      "level": "中等",
+      "type": "判断",
+      "skill": "区分 spend 与 save",
+      "prompt": "“I get twelve yuan. I spend three yuan and save the rest.” 这个孩子把 12 元都存了起来。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "看看 spend 和 save 分别用在哪一部分钱上。",
+      "explanation": "spend three yuan 是花 3 元，save the rest 是把剩下的钱存起来。"
+    },
+    {
+      "id": "pep6a-u4-07",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "按预算选购成套用品",
+      "prompt": "社团要用 15 元买一支笔和一本本子。清单：“Pen 6 yuan; small notebook 8 yuan; large notebook 11 yuan.” 哪套买得起？",
+      "options": [
+        "A pen and a small notebook.",
+        "A pen and a large notebook.",
+        "A small notebook and a large notebook."
+      ],
+      "answer": 0,
+      "hint": "同时核对要买的两类物品和它们的总价。",
+      "explanation": "笔和小本子共 14 元，符合采购要求和预算。笔和大本子要 17 元。"
+    },
+    {
+      "id": "pep6a-u4-08",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "从记录中读出储蓄差额",
+      "prompt": "“I’ve got 18 yuan for a 30-yuan bag. I can save 4 yuan a week.” 如果每周按计划存，几周后能第一次买得起？",
+      "options": [
+        "Two weeks.",
+        "Three weeks.",
+        "Four weeks."
+      ],
+      "answer": 1,
+      "hint": "先算距离目标价格还差多少钱。",
+      "explanation": "还差 12 元，每周存 4 元，3 周后刚好有 30 元。"
+    },
+    {
+      "id": "pep6a-u4-09",
+      "subject": "英语",
+      "level": "较难",
+      "type": "判断",
+      "skill": "区分预算与实际花费",
+      "prompt": "“I planned to spend ten yuan on lunch. In the end I spent eight.” 这个孩子买午饭实际花了 10 元。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "注意 planned to 和 in the end 对应的金额。",
+      "explanation": "10 元是计划的支出，in the end I spent eight 说明实际花了 8 元。"
+    }
+  ]
+}

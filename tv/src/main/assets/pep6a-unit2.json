@@ -1,0 +1,155 @@
+{
+  "id": "pep6a-unit2",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": 2,
+  "unitTitle": "Getting together",
+  "origin": "续看票自编聚会与校园活动情境练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-u2-01",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "识别聚会日期",
+      "prompt": "请柬上写着：“Come to our kite party on 8 May at two.” 聚会是哪一天？",
+      "options": [
+        "On 8 May.",
+        "At two.",
+        "For two hours."
+      ],
+      "answer": 0,
+      "hint": "找出日期，和钟点区分开。",
+      "explanation": "8 May 是日期，at two 是两点钟。"
+    },
+    {
+      "id": "pep6a-u2-02",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "礼貌接受邀请",
+      "prompt": "Tess 问：“Can you come to our class lunch?” 你很想参加，怎样回答？",
+      "options": [
+        "Sorry, I can’t.",
+        "Maybe another day.",
+        "Yes, I’d love to!"
+      ],
+      "answer": 2,
+      "hint": "看哪句话能让对方确定你会去。",
+      "explanation": "Yes, I’d love to! 表示很乐意接受邀请。"
+    },
+    {
+      "id": "pep6a-u2-03",
+      "subject": "英语",
+      "level": "简单",
+      "type": "判断",
+      "skill": "读懂邀请中的地点",
+      "prompt": "“Meet us outside the library after school.” 大家约好放学后在图书馆里面见面。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "留意 library 前面表示位置的词。",
+      "explanation": "outside the library 指图书馆外面。"
+    },
+    {
+      "id": "pep6a-u2-04",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "准备聚会物品",
+      "prompt": "Kai 说：“I’ll bring the cups. Will you bring the juice?” 你同意他的安排，会怎么回答？",
+      "options": [
+        "Sure. I’ll bring the cups.",
+        "Sure. I’ll bring the juice.",
+        "Sure. You can bring the juice."
+      ],
+      "answer": 1,
+      "hint": "分清说话人已经认领的任务和交给你的任务。",
+      "explanation": "Kai 带杯子，他请求你带果汁。用 I’ll bring the juice 表示接受。"
+    },
+    {
+      "id": "pep6a-u2-05",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "说明活动的日程",
+      "prompt": "你想问明天的分享会几点开始，哪句最合适？",
+      "options": [
+        "How long is the talk?",
+        "Who will give the talk?",
+        "What time will the talk start?"
+      ],
+      "answer": 2,
+      "hint": "听到哪一个问题时，你会回答“At ten o’clock”？",
+      "explanation": "What time 询问具体钟点，will 表示将来的安排。"
+    },
+    {
+      "id": "pep6a-u2-06",
+      "subject": "英语",
+      "level": "中等",
+      "type": "判断",
+      "skill": "读懂改期通知",
+      "prompt": "社团消息：“The club picnic is on Sunday now. Cross out Saturday on your card.” 聚餐日期改到了星期日。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "比较消息里新安排的日子和要划掉的日子。",
+      "explanation": "on Sunday now 说明新日期为星期日，原卡片上的星期六要划掉。"
+    },
+    {
+      "id": "pep6a-u2-07",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "从两项活动中选出可参加的一项",
+      "prompt": "邀请卡：“Games at 2:00. Songs at 3:00.” 每项持续 20 分钟。Ana 要到 2:45 才到，她能完整参加哪项？",
+      "options": [
+        "The songs only.",
+        "The games only.",
+        "Both the games and the songs."
+      ],
+      "answer": 0,
+      "hint": "先算游戏的结束时间，再和 Ana 的到达时间比较。",
+      "explanation": "游戏 2:20 就结束了。Ana 在 3:00 唱歌开始前到达，可以完整参加唱歌。"
+    },
+    {
+      "id": "pep6a-u2-08",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "读出邀请回复中的分工",
+      "prompt": "Noah 写道：“I can’t come early to set the tables, but I can wash the cups after lunch.” 他同意帮什么忙？",
+      "options": [
+        "Set the tables before lunch.",
+        "Wash the cups after lunch.",
+        "Bring the cups before lunch."
+      ],
+      "answer": 1,
+      "hint": "but 前后的两件事，哪一件是他有时间做的？",
+      "explanation": "Noah 不能提前摆桌子，但可以午饭后洗杯子。"
+    },
+    {
+      "id": "pep6a-u2-09",
+      "subject": "英语",
+      "level": "较难",
+      "type": "判断",
+      "skill": "比较两份活动通知",
+      "prompt": "旧通知：“Meet at the gate at four.” 新通知：“Same time, new place: Room Six.” 活动换了时间，地点没有变。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "把两份通知里的时间和地点分别对照。",
+      "explanation": "same time 表示时间仍是四点；新地点是六号教室。"
+    }
+  ]
+}

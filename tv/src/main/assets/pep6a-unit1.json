@@ -1,0 +1,86 @@
+{
+  "id": "pep6a-unit1",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": 1,
+  "unitTitle": "Amazing places",
+  "origin": "续看票自编旅行情境练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-u1-01", "subject": "英语", "level": "简单", "type": "选择",
+      "skill": "询问旅行地点",
+      "prompt": "Mia 问：“Where did you go on Saturday?” 哪句回答了她的问题？",
+      "options": ["With my dad.", "To a small island.", "By boat."], "answer": 1,
+      "hint": "这个问题想了解目的地、同行的人，还是出行方式？",
+      "explanation": "Where 询问地点。To a small island 表示去了一个小岛。"
+    },
+    {
+      "id": "pep6a-u1-02", "subject": "英语", "level": "简单", "type": "选择",
+      "skill": "规则动词过去式",
+      "prompt": "在旅行日记里补一个词：Yesterday, we ____ up a hill to see the lake.",
+      "options": ["climb", "climbing", "climbed"], "answer": 2,
+      "hint": "先找出写日记的人是在哪一天爬山的。",
+      "explanation": "Yesterday 表示昨天。climb 是规则动词，过去式为 climbed。"
+    },
+    {
+      "id": "pep6a-u1-03", "subject": "英语", "level": "简单", "type": "判断",
+      "skill": "理解旅途活动",
+      "prompt": "Leo 写道：“I walked across the old bridge.” Leo 是步行过桥的。",
+      "options": ["正确", "错误"], "answer": 0,
+      "hint": "留意桥前面表示动作的词。",
+      "explanation": "walked across the old bridge 表示步行走过那座老桥。"
+    },
+    {
+      "id": "pep6a-u1-04", "subject": "英语", "level": "中等", "type": "选择",
+      "skill": "不规则动词过去式",
+      "prompt": "选词补全照片说明：Last Friday, I ____ this photo from a boat.",
+      "options": ["took", "take", "taking"], "answer": 0,
+      "hint": "先想一想“拍照”的英文搭配，再看动作发生的时间。",
+      "explanation": "take a photo 表示拍照。照片拍于上周五，所以用 take 的过去式 took。"
+    },
+    {
+      "id": "pep6a-u1-05", "subject": "英语", "level": "中等", "type": "判断",
+      "skill": "区分去过的地点与原定计划",
+      "prompt": "Ben 写道：“We wanted to visit the tower, but it was closed. We went to the park instead.” Ben 当天登上了塔。",
+      "options": ["正确", "错误"], "answer": 1,
+      "hint": "先找原来的计划，再看 but 后来发生了什么。",
+      "explanation": "塔关闭了，他们改去了公园。wanted to visit 只说明原来的打算。"
+    },
+    {
+      "id": "pep6a-u1-06", "subject": "英语", "level": "中等", "type": "选择",
+      "skill": "用过去时询问所见",
+      "prompt": "想知道同伴昨天在山顶看到了什么，你会怎么问？",
+      "options": ["What do you see on the hill every day?", "What will you see on the hill tomorrow?", "What did you see on the hill yesterday?"], "answer": 2,
+      "hint": "对照三句中的时间词，找出和昨天对应的一句。",
+      "explanation": "询问过去看到的事物，用 What did you see ...? did 已经表示过去，see 保留原形。"
+    },
+    {
+      "id": "pep6a-u1-07", "subject": "英语", "level": "较难", "type": "选择",
+      "skill": "从游记提取先后顺序",
+      "prompt": "Nora 写道：“Before lunch, I drew the bridge. After lunch, I walked across it.” 午饭前她做了什么？",
+      "options": ["She crossed the bridge.", "She drew the bridge.", "She ate lunch on the bridge."], "answer": 1,
+      "hint": "分别找出午饭前、午饭后对应的动作。",
+      "explanation": "Before lunch 后面接 I drew the bridge，说明 Nora 午饭前画了这座桥。"
+    },
+    {
+      "id": "pep6a-u1-08", "subject": "英语", "level": "较难", "type": "选择",
+      "skill": "比较两段旅行笔记",
+      "prompt": "May: “I took the bus to Blue Lake and drew a duck.” Sam: “I rode my bike to Blue Lake and fed a duck.” 两人的旅行有什么相同点？",
+      "options": ["They rode bikes.", "They drew ducks.", "They visited the same lake."], "answer": 2,
+      "hint": "分别对照目的地、出行方式和到达后做的事。",
+      "explanation": "两人都去了 Blue Lake。May 坐公交车去画鸭子，Sam 骑车去喂鸭子。"
+    },
+    {
+      "id": "pep6a-u1-09", "subject": "英语", "level": "较难", "type": "判断",
+      "skill": "理解旅行评价中的原因",
+      "prompt": "一位游客写道：“The fort was small, but I loved it. A guide showed me a secret door.” 游客喜欢这座小城堡，是因为它很大。",
+      "options": ["正确", "错误"], "answer": 1,
+      "hint": "看看评价里怎样形容城堡的大小，又提到了什么特别的经历。",
+      "explanation": "游客说城堡很小，还特别提到了导游展示的暗门。说它“很大”与原文不符。"
+    }
+  ]
+}

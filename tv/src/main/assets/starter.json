@@ -1,0 +1,14 @@
+{
+  "id": "original-starter", "revision": 1, "edition": "通用练习", "grade": 3,
+  "items": [
+    {"id":"zh-1","subject":"语文","level":"简单","type":"选择","prompt":"“山路弯弯曲曲地伸向远方。”哪组词最接近“弯弯曲曲”的意思？","options":["笔直平坦","曲曲折折","飞快向前"],"answer":1,"hint":"想一想山路转弯的样子。"},
+    {"id":"zh-2","subject":"语文","level":"中等","type":"判断","prompt":"“一串葡萄”和“一片树叶”里的量词都用对了。","options":["正确","错误"],"answer":0,"hint":"葡萄可以成串，树叶可以按片数。"},
+    {"id":"zh-3","subject":"语文","level":"较难","type":"选择","prompt":"“风停了，湖面像一面镜子。”镜子的特点让你想到怎样的湖面？","options":["波浪很高","颜色很深","平静光滑"],"answer":2,"hint":"比较一下风停前后水面的变化。"},
+    {"id":"ma-1","subject":"数学","level":"简单","type":"选择","prompt":"三排花盆，每排 6 盆。搬走 4 盆后，还剩多少盆？","options":["14 盆","18 盆","22 盆"],"answer":0,"hint":"先算三排一共有多少盆，再减去搬走的。"},
+    {"id":"ma-2","subject":"数学","level":"中等","type":"判断","prompt":"一条 1 米长的彩带剪去 30 厘米，还剩 70 厘米。","options":["正确","错误"],"answer":0,"hint":"把 1 米换成 100 厘米再计算。"},
+    {"id":"ma-3","subject":"数学","level":"较难","type":"选择","prompt":"两盒彩笔共 28 支。甲盒比乙盒多 4 支，甲盒有几支？","options":["12 支","14 支","16 支"],"answer":2,"hint":"把甲盒的 2 支移到乙盒，两盒就一样多。"},
+    {"id":"en-1","subject":"英语","level":"简单","type":"选择","prompt":"小雨指着一只鸟说：“It is a ____.” 横线里应填什么？","options":["bird","desk","bag"],"answer":0,"hint":"想想哪个词指会飞的动物。"},
+    {"id":"en-2","subject":"英语","level":"中等","type":"判断","prompt":"“Close the door, please.” 是在请对方把门打开。","options":["正确","错误"],"answer":1,"hint":"close 和 open 的意思相反。"},
+    {"id":"en-3","subject":"英语","level":"较难","type":"选择","prompt":"同学问：“Where is my pen?” 哪一句在回答位置？","options":["It is blue.","On your desk.","Three pens."],"answer":1,"hint":"Where 问的是“在哪里”。"}
+  ]
+}

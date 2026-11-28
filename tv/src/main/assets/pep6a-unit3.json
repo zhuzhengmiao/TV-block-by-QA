@@ -1,0 +1,155 @@
+{
+  "id": "pep6a-unit3",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": 3,
+  "unitTitle": "Healthy life",
+  "origin": "续看票自编生活习惯与健康表达练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-u3-01",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "听懂日常身体感受的文字表达",
+      "prompt": "Tom 说：“My head hurts.” 他在说哪里不舒服？",
+      "options": [
+        "His foot.",
+        "His head.",
+        "His hand."
+      ],
+      "answer": 1,
+      "hint": "注意说话者在 hurts 前面提到的身体部位。",
+      "explanation": "My head hurts 表示“我头疼”。"
+    },
+    {
+      "id": "pep6a-u3-02",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "理解健康习惯词组",
+      "prompt": "“I brush my teeth before bed.” 哪个动作符合这句话？",
+      "options": [
+        "Cleaning my teeth.",
+        "Washing my hands.",
+        "Brushing my hair."
+      ],
+      "answer": 0,
+      "hint": "看看 brush 后面接的是哪个名词。",
+      "explanation": "brush my teeth 表示刷牙，before bed 表示睡前。"
+    },
+    {
+      "id": "pep6a-u3-03",
+      "subject": "英语",
+      "level": "简单",
+      "type": "判断",
+      "skill": "读取作息时间",
+      "prompt": "“Lily goes to bed at nine and gets up at seven.” Lily 晚上九点上床睡觉。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "两个时间各搭配了哪个动作？",
+      "explanation": "九点对应 goes to bed（上床睡觉），七点对应 gets up（起床）。"
+    },
+    {
+      "id": "pep6a-u3-04",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "用 should 表达建议",
+      "prompt": "班级海报写道：“We should ____ our hands before lunch.” 填哪一个词？",
+      "options": [
+        "washing",
+        "washed",
+        "wash"
+      ],
+      "answer": 2,
+      "hint": "注意 should 后面动词的形式。",
+      "explanation": "should 后用动词原形，因此填 wash。"
+    },
+    {
+      "id": "pep6a-u3-05",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "回答运动频率",
+      "prompt": "“How often do you play ball after school?” 哪句直接回答了这个问题？",
+      "options": [
+        "At the park.",
+        "For half an hour.",
+        "Twice a week."
+      ],
+      "answer": 2,
+      "hint": "对方是问地点、每次时长，还是一段时间内的次数？",
+      "explanation": "Twice a week 表示一周两次，回答频率。"
+    },
+    {
+      "id": "pep6a-u3-06",
+      "subject": "英语",
+      "level": "中等",
+      "type": "判断",
+      "skill": "区分 usually 与 today",
+      "prompt": "Eli 说：“I usually walk to school, but today I came by bus.” Eli 今天是步行到校的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "看 but 后面说明的是哪一天的情况。",
+      "explanation": "usually walk 是平常的习惯，today I came by bus 说明今天的出行方式。"
+    },
+    {
+      "id": "pep6a-u3-07",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "根据因果关系解释感受",
+      "prompt": "“I stayed up to finish my comic last night. I felt sleepy in class today.” 按这段话，孩子为什么上课犯困？",
+      "options": [
+        "The lesson started late.",
+        "The child went to bed late.",
+        "The comic was in the classroom."
+      ],
+      "answer": 1,
+      "hint": "把昨晚的行为和今天的感受连起来。",
+      "explanation": "stayed up 表示熬夜；孩子因昨晚很晚才睡，今天感到困倦。"
+    },
+    {
+      "id": "pep6a-u3-08",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "根据作息记录比较活动",
+      "prompt": "日记：“On Monday I walked for twenty minutes. On Tuesday I swam for half an hour.” 哪项运动用时更长？",
+      "options": [
+        "Swimming on Tuesday.",
+        "Walking on Monday.",
+        "They took the same time."
+      ],
+      "answer": 0,
+      "hint": "先把 half an hour 换成分钟再比较。",
+      "explanation": "half an hour 是 30 分钟，比散步的 20 分钟更长。"
+    },
+    {
+      "id": "pep6a-u3-09",
+      "subject": "英语",
+      "level": "较难",
+      "type": "判断",
+      "skill": "从生活计划中判断实际行为",
+      "prompt": "“I planned to run before breakfast. It rained, so I danced in my room instead.” 这个孩子最后改在房间里跳舞。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "planned to 表示计划；再看 instead 提到的活动。",
+      "explanation": "下雨后孩子改为在房间里跳舞，没有按原计划跑步。"
+    }
+  ]
+}

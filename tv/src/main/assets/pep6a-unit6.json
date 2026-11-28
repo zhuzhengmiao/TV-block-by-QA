@@ -1,0 +1,155 @@
+{
+  "id": "pep6a-unit6",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": 6,
+  "unitTitle": "Energy, nature and us",
+  "origin": "续看票自编能源与日常节能练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-u6-01",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "识别能源来源",
+      "prompt": "“This toy car gets energy from sunlight.” What gives the toy car energy?",
+      "options": [
+        "Water",
+        "Sunlight",
+        "Wind"
+      ],
+      "answer": 1,
+      "hint": "找出 gets energy from 后面的词。",
+      "explanation": "sunlight 是阳光，这辆玩具车的能量来自阳光。"
+    },
+    {
+      "id": "pep6a-u6-02",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "理解关灯提示",
+      "prompt": "教室的灯还亮着，最后离开的人应按这张便条做什么？“Turn off the lights when you leave.”",
+      "options": [
+        "Open the classroom door.",
+        "Leave the lights on.",
+        "Switch off the lights."
+      ],
+      "answer": 2,
+      "hint": "辨别 turn off 指打开还是关闭。",
+      "explanation": "switch off 与 turn off 都表示关闭。便条提醒离开时关灯。"
+    },
+    {
+      "id": "pep6a-u6-03",
+      "subject": "英语",
+      "level": "简单",
+      "type": "判断",
+      "skill": "理解风的作用",
+      "prompt": "“The wind turns the blades of our little windmill.” 句中让小风车叶片转动的是风。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "找 turns 前面执行动作的词。",
+      "explanation": "主语 The wind 表明风带动了小风车的叶片。"
+    },
+    {
+      "id": "pep6a-u6-04",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "在语境中理解节能建议",
+      "prompt": "“The room is empty, but the fan is still on.” Which suggestion saves electricity now?",
+      "options": [
+        "Turn off the fan.",
+        "Buy another fan.",
+        "Keep the fan on all day."
+      ],
+      "answer": 0,
+      "hint": "empty 表示房间里没有人，注意题目说的是现在。",
+      "explanation": "现在没人用风扇。把开着的风扇关掉就能减少用电。"
+    },
+    {
+      "id": "pep6a-u6-05",
+      "subject": "英语",
+      "level": "中等",
+      "type": "判断",
+      "skill": "根据条件理解太阳能装置",
+      "prompt": "“Our model has no battery. It only runs in bright light.” 把模型放进黑暗的盒子里，它仍会正常运行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "only 引出了运行必需的条件。",
+      "explanation": "模型没有电池，而且只能在明亮环境下运转，黑暗的盒子不满足这个条件。"
+    },
+    {
+      "id": "pep6a-u6-06",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "读懂比较用电量的结论",
+      "prompt": "“The old lamp and the new lamp give the same light. The new one uses less electricity.” Which lamp saves more electricity in the same hour?",
+      "options": [
+        "They use the same amount.",
+        "The new lamp.",
+        "The old lamp."
+      ],
+      "answer": 1,
+      "hint": "亮度相同，再比较 uses less 所描述的是哪盏灯。",
+      "explanation": "同样亮、开相同时间，新灯用电更少，因此更省电。"
+    },
+    {
+      "id": "pep6a-u6-07",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "根据海报选择合适的小标题",
+      "prompt": "“On sunny days, our school uses sunlight to heat water. On windy days, a wind turbine makes electricity.” Which title fits both sentences?",
+      "options": [
+        "How We Wash Clothes",
+        "A Week Without Weather",
+        "Using Energy from Nature"
+      ],
+      "answer": 2,
+      "hint": "找两种装置共同利用的东西，而非只看其中一个动作。",
+      "explanation": "两句话分别介绍学校利用阳光和风，因此共同的话题是利用自然能源。"
+    },
+    {
+      "id": "pep6a-u6-08",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "比较两天放学后的用电习惯",
+      "prompt": "“On Monday our class left three computers on after school. On Tuesday we turned them all off before going home.” Which habit changed?",
+      "options": [
+        "Whether the class turned its computers off.",
+        "How many computers the class owned.",
+        "Where the class kept its computers."
+      ],
+      "answer": 0,
+      "hint": "比较 after school 与 before going home 时，电脑处于什么状态。",
+      "explanation": "第一天放学后三台电脑还开着，第二天离开前关掉了电脑。改变的是离开时怎样处理电脑。"
+    },
+    {
+      "id": "pep6a-u6-09",
+      "subject": "英语",
+      "level": "较难",
+      "type": "判断",
+      "skill": "区分已实施措施与设想",
+      "prompt": "“We use wind power at our farm now. Next year we hope to add solar panels.” 这段话说，农场现在已经在使用新计划中的太阳能板。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "把 now 和 next year 对应的内容分开。",
+      "explanation": "现在用的是风能，太阳能板在明年的计划中。hope to 表示希望做某事。"
+    }
+  ]
+}

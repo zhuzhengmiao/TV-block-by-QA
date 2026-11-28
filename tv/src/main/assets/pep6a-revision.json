@@ -1,0 +1,155 @@
+{
+  "id": "pep6a-revision",
+  "revision": 1,
+  "edition": "人教 PEP（三年级起点）2026 年 6 月第 1 版",
+  "grade": 6,
+  "volume": "上册",
+  "isbn": "978-7-107-38936-8",
+  "unit": "Revision",
+  "unitTitle": "Learning in museums",
+  "origin": "续看票自编博物馆情境综合复习练习",
+  "scopeReference": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+  "items": [
+    {
+      "id": "pep6a-rev-01",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "复习聚会的时间与地点",
+      "prompt": "班级留言：“Meet at the museum gate at ten.” Where will the class meet?",
+      "options": [
+        "At the museum gate.",
+        "At ten o’clock.",
+        "At the bus stop."
+      ],
+      "answer": 0,
+      "hint": "先分清题目问的是 where 还是 when。",
+      "explanation": "问题问地点，at the museum gate 是地点；at ten 给出时间。"
+    },
+    {
+      "id": "pep6a-rev-02",
+      "subject": "英语",
+      "level": "简单",
+      "type": "选择",
+      "skill": "读懂与健康习惯有关的提醒",
+      "prompt": "“Bring a bottle of water for the long walk to the museum.” What should the children bring for the walk?",
+      "options": [
+        "A ticket for a boat.",
+        "A bottle of water.",
+        "A model rocket."
+      ],
+      "answer": 1,
+      "hint": "找 bring 后面直接提到的物品。",
+      "explanation": "提醒中的 a bottle of water 指一瓶水，在走较长的路时可以补水。"
+    },
+    {
+      "id": "pep6a-rev-03",
+      "subject": "英语",
+      "level": "简单",
+      "type": "判断",
+      "skill": "复习参观经历中的时间",
+      "prompt": "“We visited the space museum yesterday.” 这句话描述的是明天的参观计划。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "既看动词形式，也找表示时间的词。",
+      "explanation": "visited 是过去式，yesterday 指昨天。这是已发生的参观。"
+    },
+    {
+      "id": "pep6a-rev-04",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "阅读商店价签与购物计划",
+      "prompt": "Museum shop: a map ¥6, a pen ¥4, a card ¥3. Kim has ¥7 and buys a pen and a card. How much money is left?",
+      "options": [
+        "¥4",
+        "¥3",
+        "¥0"
+      ],
+      "answer": 2,
+      "hint": "先从价签找出 Kim 买的两样物品，注意 left 问剩余金额。",
+      "explanation": "钢笔和彩卡一共 4 + 3 = 7 元，刚好用完 7 元，剩余 0 元。"
+    },
+    {
+      "id": "pep6a-rev-05",
+      "subject": "英语",
+      "level": "中等",
+      "type": "判断",
+      "skill": "复习太阳能展品的说明",
+      "prompt": "“Outside the museum, a solar panel uses sunlight to power a clock.” 展品利用阳光让钟运行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 0,
+      "hint": "看 uses 后面的能源，以及 to power 后面的装置。",
+      "explanation": "说明写明太阳能板利用 sunlight 给 clock 供电。"
+    },
+    {
+      "id": "pep6a-rev-06",
+      "subject": "英语",
+      "level": "中等",
+      "type": "选择",
+      "skill": "复习个人参观感受",
+      "prompt": "“I liked the space room best because I could try on a model spacesuit.” Which question does the part after because answer?",
+      "options": [
+        "Why did you like the space room?",
+        "When did the space room open?",
+        "How far is the space room?"
+      ],
+      "answer": 0,
+      "hint": "because 后面给出了时间、距离还是原因？",
+      "explanation": "试穿航天服模型是喜欢展厅的原因，用 Why 提问。"
+    },
+    {
+      "id": "pep6a-rev-07",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "整合参观时间表与约定",
+      "prompt": "Moon talk: 10:00–10:20. Wind show: 10:30–10:45. Amy must leave at 10:25. Which whole event can she see from the start if she arrives at 9:50?",
+      "options": [
+        "Both events.",
+        "Only the Moon talk.",
+        "Only the wind show."
+      ],
+      "answer": 1,
+      "hint": "把两场活动的结束时间和 Amy 离开的时间放在同一条时间线上。",
+      "explanation": "她 9:50 到，月球讲座 10:20 已结束；她离开时风能演示还没有开始。"
+    },
+    {
+      "id": "pep6a-rev-08",
+      "subject": "英语",
+      "level": "较难",
+      "type": "选择",
+      "skill": "为小短剧选择连贯的结尾",
+      "prompt": "In a museum play, a child finds a lost ticket. A visitor says, “That is mine. My name is on the back.” The child checks the name. Which ending shows that the problem is solved?",
+      "options": [
+        "The visitor looks for another ticket.",
+        "The child loses the ticket again.",
+        "The child returns the ticket to the visitor."
+      ],
+      "answer": 2,
+      "hint": "结尾需要解决谁丢了什么以及东西应回到谁手里。",
+      "explanation": "孩子核对姓名后把票还给失主，失票问题得到解决。"
+    },
+    {
+      "id": "pep6a-rev-09",
+      "subject": "英语",
+      "level": "较难",
+      "type": "判断",
+      "skill": "根据两句笔记还原参观顺序",
+      "prompt": "“We saw the old coins before lunch. Later, we went back to the coin room with a guide.” 他们在导游陪同下第一次走进钱币展厅。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": 1,
+      "hint": "留意 went back 的含义，并联系午饭前的活动。",
+      "explanation": "went back 表示再次回去。午饭前他们已经看过钱币，后来才和导游返回。"
+    }
+  ]
+}
